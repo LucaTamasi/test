@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto</title>
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <strong>Contacto</strong>
+
+      <div class="controls">
+        <button class="font-btn" data-action="decrease">A-</button>
+        <button class="font-btn" data-action="reset">A</button>
+        <button class="font-btn" data-action="increase">A+</button>
+
+        <button id="toggleTheme">Modo oscuro</button>
+
+        <a href="index.html" class="btn-link">Inicio</a>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>Formulario de contacto</h2>
+      <p class="muted">Todos los campos son obligatorios.</p>
+
+      <div id="formSuccess" class="success-message">
+        ✅ Tus datos fueron enviados correctamente.
+      </div>
+
+      <form id="contactForm" novalidate>
+        <div>
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre">
+          <div class="error-message" data-error-for="nombre"></div>
+        </div>
+
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="ejemplo@correo.com">
+          <div class="error-message" data-error-for="email"></div>
+        </div>
+
+        <div>
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribí tu mensaje"></textarea>
+          <div class="error-message" data-error-for="mensaje"></div>
+        </div>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <footer>
+      &copy; <span id="year"></span> Tu Nombre.
+    </footer>
+  </div>
+</body>
+</html>

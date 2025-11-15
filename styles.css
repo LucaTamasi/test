@@ -1,0 +1,137 @@
+:root {
+  --bg: #f5f5f5;
+  --card: #f4c430;
+  --text: #222;
+  --muted: #666;
+  --border: #ddd;
+  --accent: #f4c430;
+  --error: #d9534f;
+  --success: #28a745;
+}
+
+body.dark {
+  --bg: #121212;
+  --card: #f4c436;
+  --text: #f5f5f5;
+  --muted: #bbb;
+  --border: #333;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.page {
+  max-width: 900px;
+  margin: auto;
+  padding: 1rem;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border);
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.controls {
+  display: flex;
+  gap: 0.5rem;
+}
+
+button, .btn-link {
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: inherit;
+  padding: 0.3rem 0.6rem;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem;
+  margin-top: 1rem;
+}
+
+.presentacion {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.presentacion img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--border);
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.skills-list {
+  padding-left: 1.2rem;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+input, textarea {
+  background: transparent;
+  padding: 0.4rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: inherit;
+}
+
+input.error, textarea.error {
+  border-color: var(--error);
+}
+
+.error-message {
+  font-size: 0.8rem;
+  color: var(--error);
+}
+
+.success-message {
+  display: none;
+  border: 1px solid var(--success);
+  color: var(--success);
+  padding: 0.5rem;
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+}
+
+footer {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+/* Responsive simple */
+@media (max-width: 600px) {
+  .presentacion {
+    flex-direction: column;
+    text-align: center;
+  }
+}

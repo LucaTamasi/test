@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Presentación</title>
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <strong>Mi Portafolio</strong>
+
+      <div class="controls">
+        <button class="font-btn" data-action="decrease">A-</button>
+        <button class="font-btn" data-action="reset">A</button>
+        <button class="font-btn" data-action="increase">A+</button>
+
+        <button id="toggleTheme">Modo oscuro</button>
+
+        <a href="contacto.html" class="btn-link">Contacto</a>
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="presentacion">
+        <img src="https://via.placeholder.com/150" alt="Foto tuya">
+        <div>
+          <h1>Tu nombre</h1>
+          <p class="muted">
+            Acá va tu presentación corta. Quién sos, qué estudiás, etc.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Habilidades</h2>
+      <p class="muted">Agregá lo que quieras para aprobar.</p>
+
+      <ul class="skills-list">
+        <li>HTML y CSS básicos</li>
+        <li>JavaScript y jQuery</li>
+        <li>Trabajo en equipo</li>
+        <li>Proactividad</li>
+      </ul>
+    </section>
+
+    <footer>
+      &copy; Tu Nombre.
+    </footer>
+  </div>
+</body>
+</html>
